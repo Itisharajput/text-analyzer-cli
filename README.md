@@ -3,7 +3,7 @@ A professional command-line text analyzer built with Python that performs word c
 
 ## Features
 - Word Counter
-- Chaaracter Counter
+- Character Counter
 - Top word frequency
 - Error Handling
 
